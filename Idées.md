@@ -35,7 +35,12 @@ Inconvénients :
 
 ### Description
 
+La solution serait d'ajouter un lecteur de carte SD pour pouvoir sauvegarder toutes les données. Ainsi on a en un seul block le microcontrôleur et l'IA.
+
 ![image](https://user-images.githubusercontent.com/72098143/192271432-a338224e-1ede-4f4d-87d1-b8dd754eebcd.png)
+
+### Avantages/inconvénients
+
 
 
 
