@@ -50,7 +50,7 @@ Inconvénients :
 - Système potentiellement lent à l'entrainement (CPU faible).
 - Absence d'IHM pour l'utilisation.
 
-## Contraintes de développement
+### Contraintes de développement
 
 Nécessité de suivre les langages compatibles avec Arduino pour le développement de l'IA. De plus le système doit complètement être indépendant
 > Python est disponible mais pour Arduino ca risque être trop lourd contrairement au C/C++.
