@@ -29,7 +29,11 @@ Inconvénients :
 
 - L'IA doit apprendre de son utilisateur et ainsi les sauvegarder localement sur  le téléphone.
 - L'application doit avoir une interface ludique et simple pour l'utilisateur.
-> A noter que l'application pourra donner toutes les informations général de l'état de la prothèse et aussi voir ou elle en est dans son apprentissage. 
+> A noter que l'application pourra donner toutes les informations général de l'état de la prothèse et aussi voir ou elle en est dans son apprentissage.
+
+## Arduino coupler à un lecteur SD
+
+
 
 
 
