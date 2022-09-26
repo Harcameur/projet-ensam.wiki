@@ -45,12 +45,14 @@ Avantages :
 
 - système indépendant (sans interaction extérieur) simple d'utilisation.
 
-Inconvenients : 
+Inconvénients : 
 
-- Systeme potentiellement lent à l'entrainement (cpu faible).
+- Système potentiellement lent à l'entrainement (CPU faible).
 - Absence d'IHM pour l'utilisation.
 
+## Contraintes de développement
 
+Nécessité de suivre les langages compatibles avec Arduino pour le développement de l'IA. De plus le système doit complètement être indépendant
 
 
 
