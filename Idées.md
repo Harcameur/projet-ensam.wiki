@@ -20,8 +20,17 @@ Avantage :
 
 Inconvénients :
 
-- Met à disposition un téléphone à un jeune enfant
-- la connexion Bluetooth risque d'être très consommatrice
+- Met à disposition un téléphone à un jeune enfant.
+- La connexion Bluetooth risque d'être très consommatrice.
+- Les données collecter risque être volumineuse pour un téléphone.
+
+### Contrainte de développement
+
+- L'IA doit apprendre de son utilisateur et ainsi les sauvegarder localement sur  le téléphone.
+- L'application doit avoir une interface ludique et simple pour l'utilisateur.
+> A noter que l'application pourras donner toutes les informations général de l'état de la prothèse. 
+
+
 
 
  
