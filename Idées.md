@@ -1,0 +1,27 @@
+# Solutions trouvés
+
+## Connexion Bluetooth mobile Arduino
+
+### Description
+
+La solution serait de connecter le microcontrôleur à son mobile via le Bluetooth. Ainsi l'Arduino est une interface entre l'IA et le système mécanique envoyant les données capteur au téléphone et réceptionnant les données de commande du téléphone.
+
+![image](https://user-images.githubusercontent.com/72098143/192240532-c2be0d9e-0b24-4ed9-b1fb-79845cd3c437.png)
+
+_(figure 1) Schéma fonctionnel théorique_
+
+### Avantages/inconvénients
+
+Avantage :
+
+- Palie le manque de mémoire et au manque de puissance de l'Arduino seul.
+- Permet d'augmenter le complexité de l'algorithme.
+- Mets a disposition une interface ludique et simple pour le jeune utilisateur et à ses parents.
+
+Inconvénients :
+
+- Met à disposition un téléphone à un jeune enfant
+- la connexion Bluetooth risque d'être très consommatrice
+
+
+ 
