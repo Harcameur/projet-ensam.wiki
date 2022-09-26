@@ -17,6 +17,7 @@ Avantage :
 - Palie le manque de mémoire et au manque de puissance de l'Arduino seul.
 - Permet d'augmenter le complexité de l'algorithme.
 - Mets a disposition une interface ludique et simple pour le jeune utilisateur et à ses parents.
+- Le suivi d'apprentissage est plus accessibles pour l'utilisateur.
 
 Inconvénients :
 
@@ -28,7 +29,7 @@ Inconvénients :
 
 - L'IA doit apprendre de son utilisateur et ainsi les sauvegarder localement sur  le téléphone.
 - L'application doit avoir une interface ludique et simple pour l'utilisateur.
-> A noter que l'application pourras donner toutes les informations général de l'état de la prothèse. 
+> A noter que l'application pourra donner toutes les informations général de l'état de la prothèse et aussi voir ou elle en est dans son apprentissage. 
 
 
 
