@@ -1,5 +1,0 @@
-# Préambule
-Ce projet s’intéresse au développement d’une prothèse de bras myoélectrique pour les enfants souffrant d’agénésie de la main. La finalité du projet consistera à l’intégration d’actionneur, de capteur myoélectrique dans une prothèse réalisée en prototypage rapide. La phase d’éducation à l’utilisation de la prothèse myoélectrique est souvent complexe et éprouvant pour l’utilisateur. Dans le cadre d’enfants utilisateurs, il est généralement impossible d’achever cette éducation. Le projet, propose d’employer des méthodes d’apprentissages issues du domaine de l’intelligence artificielle afin que la prothèse s’adapte à son utilisateur plutôt que son inverse.
-
-# Introduction
-Une des grandes contraintes ici est le manque de puissant de microcontrôleur pour supporter la présence d'une IA ainsi l'objectif sera d'externaliser celle-ci. Par ailleurs le projet vise un public plutôt jeune, il est préférable d'avoir un système assez ludique pour que l'utilisateur soit à l'aise avec.
