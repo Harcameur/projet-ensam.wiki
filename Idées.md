@@ -41,6 +41,14 @@ La solution serait d'ajouter un lecteur de carte SD pour pouvoir sauvegarder tou
 
 ### Avantages/inconvénients
 
+Avantages : 
+
+- système indépendant (sans interaction extérieur) simple d'utilisation.
+
+Inconvenients : 
+
+- Systeme potentiellement lent à l'entrainement (cpu faible).
+- Absence d'IHM pour l'utilisation.
 
 
 
