@@ -55,6 +55,16 @@ Inconvénients :
 Nécessité de suivre les langages compatibles avec Arduino pour le développement de l'IA. De plus le système doit complètement être indépendant
 > Python est disponible mais pour Arduino ca risque être trop lourd contrairement au C/C++.
 
+# Solution de départ
+
+Pour le début du projet on va faire avec un ordinateur qui sert de cerveau et l'Arduino d'interface pour réfléchir a l'algorithme de l'IA.
+Ainsi pour le fonctionnement du système on va avoir l'Arduino connecté en permanence en usb.
+
+## Présentation fonctionnelle théorique
+
+Le principe du système va être très proche de celui avec le téléphone mobile ainsi le schéma fonctionnelle
+
+![image](https://user-images.githubusercontent.com/72098143/192517116-235562ef-43bc-4b36-a2dc-f1df2f6170fb.png)
 
 
 
