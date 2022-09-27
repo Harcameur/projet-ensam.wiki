@@ -62,9 +62,30 @@ Ainsi pour le fonctionnement du système on va avoir l'Arduino connecté en perm
 
 ## Présentation fonctionnelle théorique
 
-Le principe du système va être très proche de celui avec le téléphone mobile ainsi le schéma fonctionnelle
+Le principe du système va être très proche de celui avec le téléphone mobile ainsi ce schéma fonctionnelle :
 
 ![image](https://user-images.githubusercontent.com/72098143/192517116-235562ef-43bc-4b36-a2dc-f1df2f6170fb.png)
+
+On découpe en deux phase d'utilisation : 
+- Une phase d'entrainement au branchement (pour recalibrer le système).
+- Une phase d'utilisation comme entendu dans l'intitulé du projet.
+
+## Objectifs
+
+L'objectifs de ce modèle va être : 
+- De mettre en place une acquisition correct dans l'Arduino pour la futur IA.
+- Mettre en place les entrainements de l'IA avec les acquisitions faites (entrainements avec les données récolté des capteurs).
+- Utilisations de l'IA avec une acquisition en direct avec des actions prédéfinis.
+
+Ces 3 points sont les objectifs principaux de l'étape Initial qui a pour objectif de voir l'algorithmie générale du système.
+
+## Les limites et futures objectifs
+
+Une des grosses limites de ce système c'est l'encombrement avec la nécessité d'avoir l'ordinateur branché sur l'Arduino. Une phase d'entrainement non rigoureuse pour une utilisation future vis à vis de l'enfant.
+
+Ainsi, la possibilité d'externalisé la partie intelligente du système via le téléphone il va falloir voir ca faisabilité et voir quelle moyen de communication on peut utiliser entre celui ci et l'Arduino.
+Pour la partie entrainement la mise en place d'une procédure précise d'entrainement à répéter à chaque branchage d'électrode le tout de façon simple et ludique (animation du geste à faire + design accueillant).
+
 
 
 
