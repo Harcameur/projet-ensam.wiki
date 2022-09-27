@@ -81,10 +81,10 @@ Ces 3 points sont les objectifs principaux de l'étape Initial qui a pour object
 
 ## Les limites et futures objectifs
 
-Une des grosses limites de ce système c'est l'encombrement avec la nécessité d'avoir l'ordinateur branché sur l'Arduino. Une phase d'entrainement non rigoureuse pour une utilisation future vis à vis de l'enfant.
+Une des grosses limites de ce système, c'est l'encombrement avec la nécessité d'avoir l'ordinateur branché sur l'Arduino. Une phase d'entrainement non rigoureuse pour une utilisation future vis à vis de l'enfant.
 
 Ainsi, la possibilité d'externalisé la partie intelligente du système via le téléphone il va falloir voir ca faisabilité et voir quelle moyen de communication on peut utiliser entre celui ci et l'Arduino.
-Pour la partie entrainement la mise en place d'une procédure précise d'entrainement à répéter à chaque branchage d'électrode le tout de façon simple et ludique (animation du geste à faire + design accueillant).
+Pour la partie entrainement il faut mettre en place d'une procédure précise d'entrainement à répéter à chaque branchage d'électrode le tout de façon simple et ludique (animation du geste à faire + design accueillant).
 
 
 
