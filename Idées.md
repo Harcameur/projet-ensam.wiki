@@ -12,6 +12,8 @@ _(figure 1) Schéma fonctionnel théorique_
 
 ![esp drawio](https://user-images.githubusercontent.com/72098143/195153590-ec0f641e-1698-4e65-a698-43d27ea24350.png)
 
+_(figure 1) Schéma fonctionnel complet_
+
 ### Avantages/inconvénients
 
 Avantage :
