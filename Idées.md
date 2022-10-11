@@ -10,6 +10,8 @@ La solution serait de connecter le microcontrôleur à son mobile via le Bluetoo
 
 _(figure 1) Schéma fonctionnel théorique_
 
+![esp drawio](https://user-images.githubusercontent.com/72098143/195153590-ec0f641e-1698-4e65-a698-43d27ea24350.png)
+
 ### Avantages/inconvénients
 
 Avantage :
