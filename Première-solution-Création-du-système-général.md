@@ -85,9 +85,21 @@ Nous utilisons la bibliothèque Serial pour pouvoir récupérer les données que
 
 ### L'acquisition de données
 
-### Le plotter*
+### Le plotter
 
 ### Le typeur
 
 Pour le début de l'expérience nous avons 3 types : Aucune action, serrer, ou écarter.
- 
+Voici des exemples de courbes obtenus sur les 3 types : 
+
+![sans_bouger](https://user-images.githubusercontent.com/72098143/196213805-ef5ceee6-8621-409b-b748-3b5550dc1f3a.png)
+
+__ Aucune Action
+
+![serrer](https://user-images.githubusercontent.com/72098143/196213813-b7b2eb7a-ce0a-4ee2-ab60-499820cf6696.png)
+
+__ Action de serrer
+
+![ecarter](https://user-images.githubusercontent.com/72098143/196213821-515f74eb-0c8e-4ac3-a608-3d6fdb96ec72.png)
+
+__ Action d'écarter
