@@ -104,6 +104,6 @@ _Figure : Action de serrer_
 
 _Figure : Action d'écarter_
 
-## Conclusions
+## Conclusion
 
 On va commencer à faire des jeux de données pour passer à la partie IA et commencer à détecter l'action selon la courbe.
