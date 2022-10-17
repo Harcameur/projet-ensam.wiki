@@ -10,7 +10,14 @@ Ensuite on va dimensionner l'IA et son système neuronal et l'entrainer a la dé
 ### Introduction
 
 Pour la suite nous avons d'abord pris en main de l'Arduino avec des exemples simples.
-Une fois de retour sur le capteur EMG, on va reprendre le programme du rapport de l'année précédent : 
+Une fois de retour sur le capteur EMG, on va reprendre le programme du rapport de l'année précédent  et le modifié à notre façon: 
+
+### Branchement
+
+Pour avoir une idée de à quoi ressemble le montage voici une photo:
+![Image](https://user-images.githubusercontent.com/72098143/196209298-54e8e210-a454-496f-8b7a-f509f7f38d1e.jpeg)
+
+### Code
 
 ```C
 void setup() {
@@ -42,3 +49,24 @@ C'est la première version du programme ici,
 
 > On remarque ici la présence de deux entrés analogiques c'est pour tester la différences entre les deux cartes. Pour la suite on va donc garder la carte en entré analogique en A1
 
+Le programme se construit en 3 partie:
+* L'acquisition des entrées analogiques : 
+```C
+  int sensorValue1 = analogRead(A0);
+  int sensorValue2 = analogRead(A1);
+```
+* Centrage des données : 
+```C
+  int valueCorrected1 = abs(sensorValue1 - 208);
+  int valueCorrected2 = abs(sensorValue2 - 208);
+```
+* Filtrage du bruit : 
+```C
+  if (valueCorrected1 <= 6) {
+    valueCorrected1 = 0;
+  }
+
+  if (valueCorrected2 <= 10) {
+    valueCorrected2 = 0;
+  }
+```
