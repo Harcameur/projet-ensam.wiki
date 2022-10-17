@@ -71,5 +71,7 @@ Le programme se construit en 3 partie:
   }
 ```
 
+> A Noter qu'on risque modifier les valeurs des filtres au fur et à mesure des acquisitions sur l'ordinateur.
+
 ## Acquisition Python
 
