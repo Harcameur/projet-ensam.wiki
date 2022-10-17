@@ -75,3 +75,19 @@ Le programme se construit en 3 partie:
 
 ## Acquisition Python
 
+### Introduction
+
+Nous utilisons la bibliothèque Serial pour pouvoir récupérer les données que nous envoie l'Arduino via le port 'COM' notre outil se découpe en 3 parties:
+
+* L'acquisition de données sur le port et sauvegarde dans un fichier csv
+* Un 'plotter' pour observer les courbes de données
+* Un typeur de données pour trier les courbes
+
+### L'acquisition de données
+
+### Le plotter*
+
+### Le typeur
+
+Pour le début de l'expérience nous avons 3 types : Aucune action, serrer, ou écarter.
+ 
