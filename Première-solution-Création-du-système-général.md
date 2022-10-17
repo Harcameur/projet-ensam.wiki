@@ -103,3 +103,7 @@ _Figure : Action de serrer_
 ![ecarter](https://user-images.githubusercontent.com/72098143/196213821-515f74eb-0c8e-4ac3-a608-3d6fdb96ec72.png)
 
 _Figure : Action d'écarter_
+
+## Conclusions
+
+On va commencer à faire des jeux de données pour passer à la partie IA et commencer à détecter l'action selon la courbe.
