@@ -2,6 +2,15 @@
 
 ## Introduction
 
+Ayant des soucis ave l'acquisition de données, je suis passé sur un jeu de données que j'ai trouvé en ligne https://www.kaggle.com/code/akshita72/hand-gesture-recognition-from-emg-signals/data dont je remercie le créateur de le laisser à disposition au public.
+
+Le principe du jeu de donnée c'est d'avoir 64 points sur les signaux musculaires d'une personne et de détecter si la personne fait un signe:
+`0 - Pierre` `1 - Ciseaux` `2 - Papier` `3 - Ok`
+
+### Configuration
+
+Au vu du jeu de données (de plutôt grande taille) le solver choisi est `adam`. Il est le plus adapté sur les jeu de grande taille et traite relatviement vite celle-ci.
+
 ## Optimisation
 
 ### Trouble du début
