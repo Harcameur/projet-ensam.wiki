@@ -48,6 +48,7 @@ Après avoir tâtonné pour augmenté les scores de l'ia, une disposition semble
 > En testant 63, 128 et enfin 189 j'ai vu que le score tant vers 0.9 comme le montre la figure ci dessous.
 
 ![image](https://user-images.githubusercontent.com/72098143/207854788-1c6c6320-f968-44e1-93ef-0955193acd9a.png)
+
 _ figure 128 neurones_
 
 La présence de multiple couche n'augmentait pas le score bien au contraire on était plus vers les 0,87.
