@@ -11,6 +11,9 @@ Le principe du jeu de donnée c'est d'avoir 64 points sur les signaux musculaire
 
 Au vu du jeu de données (de plutôt grande taille) le solver choisi est `adam`. Il est le plus adapté sur les jeu de grande taille et traite relatviement vite celle-ci.
 
+> La configuration de l'ia est dans le fichier `data_analyse > ia_training > config.py` toutes les variables y sont stockés.
+> https://github.com/Harcameur/projet-ensam/blob/main/data_analyse/ia_training/config.py
+
 ## Optimisation
 
 ### Trouble du début
