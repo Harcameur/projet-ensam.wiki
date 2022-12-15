@@ -14,6 +14,10 @@ Au vu du jeu de données (de plutôt grande taille) le solver choisi est `adam`.
 > La configuration de l'ia est dans le fichier `data_analyse > ia_training > config.py` toutes les variables y sont stockés.
 > https://github.com/Harcameur/projet-ensam/blob/main/data_analyse/ia_training/config.py
 
+### Ratio de test
+
+On choisi aussi pour l'entrainement la part des données utilisé en test une fois l'IA entrainé. On utilise ici 40% du jeu. Après des test ce ratio parait être le bon compromis entrainement/test.
+
 ## Optimisation
 
 ### Trouble du début
@@ -38,4 +42,39 @@ Ce changement signifie qu'on passe d'une fonction `f(x) = tanh(x)` à `f(x) = ma
 
 ### Changement de dispositif neuronal
 
- 
+Après avoir tâtonné pour augmenté les scores de l'ia, une disposition semble se démarquer:
+1 seul couche de neurone qui tant à s'approcher des multiple de 63.
+
+> En testant 63, 128 et enfin 189 j'ai vu que le score tant vers 0.9 comme le montre la figure ci dessous.
+
+![image](https://user-images.githubusercontent.com/72098143/207854788-1c6c6320-f968-44e1-93ef-0955193acd9a.png)
+_ figure 128 neurones_
+
+La présence de multiple couche n'augmentait pas le score bien au contraire on était plus vers les 0,87.
+
+Aussi 189 neurones obtiens de façon plus récurrente un score de 0,91 donc c'est celui qu'on va garder.
+
+## Conclusion
+
+Au final on va garder comme configuration : 
+
+* fonction d'activation : `relu, f(x) = max(0,x)`
+* Le solveur : `Solveur Adam`
+* Le ratio de test : `40% du jeu de test`
+* Disposition des neurones : `1 couches de 189`
+
+> Extrait de `config.py` : 
+
+```Python
+"""CONFIGURATION MODULE
+"""
+
+TEST_RATIO = 0.4
+
+CEL_LAYER = (189,)
+
+ACTIVATION = 'relu'
+
+SOLVER = 'adam'
+```
+Cette configuration nous maintient à 0.91 de score de test et 1 d'entrainement ce qui est plutôt très satisfaisant.
