@@ -30,3 +30,9 @@ En changeant le type d'activation on a de `tanh` vers `relu` on a un changement 
 ![image](https://user-images.githubusercontent.com/72098143/207849589-1c9a6c74-c4f0-4036-8602-98769b5e174f.png)
 
 Ce changement signifie qu'on passe d'une fonction `f(x) = tanh(x)` à `f(x) = max(0,x)`
+
+> On ne parlera pas de `identity` (`f(x) = x`) qui a un résultat inférieur à 0,3. Pour `logistic` (`f(x) = 1/(1+exp(x))`) on a les mêmes résultats que pour tanh donc pour la suite on va obtimiser avec relu.
+
+### Changement de dispositif neuronal
+
+ 
